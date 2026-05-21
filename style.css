@@ -1,0 +1,55 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-image: url("background.jpg");
+    background-size: cover;      /* l’image couvre tout l’écran */
+    background-repeat: no-repeat;
+}
+
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+canvas {
+    border: 2px solid pink;
+    background-color: white;
+}
+
+@font-face {
+    font-family: 'Symphony Pro';
+    src: url('SymphonyPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1 {
+  font-family: "Symphony Pro", sans-serif;
+  text-align: center;
+	font-size: 3.5rem;
+    color: black;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px pink;
+    }
+    to {
+        text-shadow: 0 0 20px hotpink, 0 0 40px pink;
+    }
+}
+
+#result {
+    white-space: pre-line;  /* autorise les retours à la ligne */
+    font-size: 1.2rem;
+    margin-top: 15px;
+    color: black;
+    font-weight: bold;
+}
